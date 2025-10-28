@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Desa Watugede</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="bg-fixed"></div>
+
+  <!-- Navbar -->
+  <nav>
+    <div class="logo-container">
+      <img src="logo.png" class="logo" alt="Logo Desa Watugede">
+      <div><strong>Desa Watugede<br>Singosari</strong></div>
+    </div>
+
+    <!-- Hamburger menu -->
+    <div class="menu-toggle" id="menu-toggle">&#9776;</div>
+
+    <ul id="nav-links">
+      <li><a href="indexx.html">Home</a></li>
+      <li><a href="indexxx.html">Profil Desa</a></li>
+      <li><a href="indexxxx.html">Infografis</a></li>
+      <li><a href="indexxxxx.html">Berita</a></li>
+      <li><a href="indexxxxxx.html">PPID</a></li>
+    </ul>
+  </nav>
+
+  <!-- Konten -->
+  <div class="isi">
+    <h1>Selamat Datang di Desa Watugede</h1>
+    <p>Desa Watugede, yang terletak di Kecamatan Singosari, Kabupaten Malang, Jawa Timur, adalah desa yang kaya akan sejarah, budaya, dan keindahan alam. Desa ini memiliki Petirtaan Watugede, perkebunan hijau, dan tradisi lokal yang masih dijaga oleh masyarakat.</p>
+    <p>Desa ini juga aktif dalam berbagai program pemberdayaan masyarakat, pendidikan, dan wisata, sehingga menjadikan Desa Watugede tempat yang harmonis antara sejarah, budaya, dan kehidupan modern.</p>
+  </div>
+
+  <!-- Tombol -->
+  <div class="buttons">
+    <a href="indexxxxxxx.html" class="button">Kunjungan</a>
+    <a href="indexxxxxxxx.html" class="button">Pengaduan</a>
+  </div>
+
+  <!-- JS untuk hamburger -->
+  <script>
+    const toggle = document.getElementById('menu-toggle');
+    const navLinks = document.getElementById('nav-links');
+
+    toggle.addEventListener('click', () => {
+      navLinks.classList.toggle('active');
+    });
+  </script>
+</body>
+</html>
